@@ -165,3 +165,8 @@ int main() {
     std::cout << calculator.evaluate("4 * (2 + 3)") << std::endl;   // 20
     std::cout << calculator.evaluate("(7 + 9) / 8") << std::endl;   // 2
 }
+
+
+
+
+//credit to https://rosettacode.org/wiki/Parsing/Shunting-yard_algorithm#C++, pulled a lot of code from there
